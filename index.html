@@ -1,0 +1,1613 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Responsive Header + Voice & Search</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+<div class="main-head">
+  <header id="mainHeader">
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <div class="left"><i id="menuToggle" class="fa fa-bars"></i></div>
+      <div class="center"><img src="logo.png" alt="Logo" style="width:90px;height:50px;border-radius:8px;"></div>
+      <div class="right">
+        <div class="dropdown">
+          <i class="fa fa-globe"></i>
+          <div class="dropdown-content">
+            <a href="#">EN</a>
+            <a href="#">AR</a>
+          </div>
+        </div>
+        <i class="fa fa-user"></i>
+        <div class="dropdown">
+          <i class="fa fa-flag"></i>
+          <div class="dropdown-content">
+            <a href="#">UAE</a>
+            <a href="#">UK</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#">Home</a>
+      <a href="#">Properties</a>
+      <a href="#">Agent</a>
+      <a href="#">Agency</a>
+      <a href="#">Loan</a>
+    </div>
+
+    <!-- Desktop Header -->
+    <div class="logo desktop-logo"><a href="#"><img src="logo.png" alt="Logo"></a></div>
+    <nav class="menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Properties</a></li>
+        <li><a href="#">Agent</a></li>
+        <li><a href="#">Agency</a></li>
+        <li><a href="#">Loan</a></li>
+        <li><a href="#">Country</a></li>
+        <li><a href="#">Language</a></li>
+        <li><a href="#"><i class="fa fa-bell"></i></a></li>
+        <li><a href="#"><i class="fa fa-user"></i> Sign In</a></li>
+        <li><a href="#"><i class="fa fa-heart"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Search Section -->
+  <div class="content-center">
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search what you need..." />
+      <button class="btn-camera" onclick="document.getElementById('cameraInput').click()"><i class="fa fa-camera"></i></button>
+      <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display:none" />
+      <button class="btn-mic" id="micBtn"><i class="fa fa-microphone"></i></button>
+      <button class="btn-search" id="searchBtn"><i class="fa fa-search"></i></button>
+    </div>
+
+   
+      <div class="filters">
+	     <select><option>All Status </option><option>Rent</option><option>Sale</option></select>
+        <select><option>Property Type</option><option>Apartment</option><option>Villa</option></select>
+        <select><option>All Cities</option><option>Dubai</option><option>Abu Dhabi</option></select>
+        <select><option>Bedrooms</option><option>1</option><option>2</option></select>
+        <select><option>Max. Price</option><option>$1000</option><option>$2000</option></select>
+        <button class="search-btn">Search</button>
+      </div>
+    
+  </div>
+</div>
+
+
+  <!-- ===== Marquee Section ===== -->
+  <div class="marquee-wrap">
+    <div class="marquee" id="marquee">
+      <ul class="group">
+        <li><img src="pic1.png" alt=""><span class="tag">SALE</span></li>
+        <li><img src="pic2.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic3.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic4.png" alt=""><span class="tag">SALES</span></li>
+        <li><img src="pic5.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic6.png" alt=""><span class="tag">SALE</span></li>
+        <li><img src="pic7.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic8.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic9.png" alt=""><span class="tag">SALES</span></li>
+        <li><img src="pic10.png" alt=""><span class="tag">SALES</span></li>
+
+        <!-- duplicate for seamless scroll -->
+        <li><img src="pic1.png" alt=""><span class="tag">SALE</span></li>
+        <li><img src="pic2.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic3.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic4.png" alt=""><span class="tag">SALES</span></li>
+        <li><img src="pic5.png" alt=""><span class="tag">RENT</span></li>
+        <li><img src="pic6.png" alt=""><span class="tag">SALE</span></li>
+      </ul>
+    </div>
+  </div>
+</div>
+<!-- 2 Marquee City Section start-->
+
+ 
+
+
+<!-- All City Section start-->
+  <div class="city-div">
+  <h1>Choose Your Desired City</h1>
+
+  <div class="carousel-city" id="carouselCity">
+    <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+    <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+
+    <div class="carousel-track" id="carouselTrack">
+      <div class="city-pic"><img src="city1.png"><div class="city-pic-content"><div class="properties">5012 Properties</div><div class="city">Dubai</div></div><a href="#" class="more-details">MORE DETAILS</a></div>
+      <div class="city-pic"><img src="city2.png"><div class="city-pic-content"><div class="properties">1224 Properties</div><div class="city">Sharjah</div></div><a href="#" class="more-details">MORE DETAILS</a></div>
+      <div class="city-pic"><img src="city3.png"><div class="city-pic-content"><div class="properties">3507 Properties</div><div class="city">Abu Dhabi</div></div><a href="#" class="more-details">MORE DETAILS</a></div>
+      <div class="city-pic"><img src="city4.png"><div class="city-pic-content"><div class="properties">2305 Properties</div><div class="city">Ajman</div></div><a href="#" class="more-details">MORE DETAILS</a></div>
+      <div class="city-pic"><img src="city5.png"><div class="city-pic-content"><div class="properties">4122 Properties</div><div class="city">Marina</div></div><a href="#" class="more-details">MORE DETAILS</a></div>
+      <div class="city-pic"><img src="city6.png"><div class="city-pic-content"><div class="properties">1800 Properties</div><div class="city">Jumeirah</div></div><a href="#" class="more-details">MORE DETAILS</a></div>
+    </div>
+
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+</div>
+
+<!-- 3 All City Section end -->
+
+
+<!-- 4 Property Gallery Section -->
+  <div class="gallery">
+    <h1>Latest Properties in Dubai</h1>
+    <p>Find your next home from our curated property listings.</p>
+
+       <div class="property-grid">
+      <!-- Property Cards -->
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic1.png" alt="Property 1">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Burj Views Residence</h3>
+          <div class="property-price">AED 2,450,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Downtown Dubai</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>3 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>2 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>1,850 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic2.png" alt="Property 2">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Sea View Luxury Villa</h3>
+          <div class="property-price">AED 350,000/yr</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Dubai Marina</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>4 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>3 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>3,200 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+        <img src="pic4.png" alt="Property 1">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Dream Luxury Penthouse</h3>
+          <div class="property-price">AED 8,00,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Palm Jumeirah</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>5 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>4,500 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+	  
+	  
+	  <div class="property-card">
+        <div class="property-image">
+          <img src="pic4.png" alt="Property 1">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Burj Views Residence</h3>
+          <div class="property-price">AED 2,450,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Downtown Dubai</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>3 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>2 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>1,850 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic5.png" alt="Property 2">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Sea View Luxury Villa</h3>
+          <div class="property-price">AED 350,000/yr</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Dubai Marina</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>4 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>3 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>3,200 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic6.png" alt="Property 3">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Dream Luxury Penthouse</h3>
+          <div class="property-price">AED 8,900,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Palm Jumeirah</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>5 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>4,500 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+	  
+	  
+	  <div class="property-card">
+        <div class="property-image">
+          <img src="pic7.png" alt="Property 1">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Burj Views Residence</h3>
+          <div class="property-price">AED 2,450,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Downtown Dubai</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>3 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>2 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>1,850 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic8.png" alt="Property 2">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Sea View Luxury Villa</h3>
+          <div class="property-price">AED 350,000/yr</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Dubai Marina</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>4 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>3 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>3,200 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic9.png" alt="Property 3">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Dream Luxury Penthouse</h3>
+          <div class="property-price">AED 4,900,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Palm Jumeirah</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>5 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>4,500 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+	  
+	  <div class="property-card">
+        <div class="property-image">
+          <img src="pic10.png" alt="Property 1">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Burj Views Residence</h3>
+          <div class="property-price">AED 2,450,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Downtown Dubai</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>3 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>2 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>1,850 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic11.png" alt="Property 2">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Sea View Luxury Villa</h3>
+          <div class="property-price">AED 350,000/yr</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Dubai Marina</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>4 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>3 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>3,200 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+
+      <div class="property-card">
+        <div class="property-image">
+          <img src="pic12.png" alt="Property 3">
+        </div>
+        <div class="property-info">
+          <h3 class="property-title">Dream Luxury Penthouse</h3>
+          <div class="property-price">AED 1100,000</div>
+          <div class="property-address"><i class="fas fa-map-marker-alt"></i> Palm Jumeirah</div>
+          <div class="property-details">
+            <div class="detail"><i class="fas fa-bed"></i><span>5 Beds</span></div>
+            <div class="detail"><i class="fas fa-bath"></i><span>4 Baths</span></div>
+            <div class="detail"><i class="fas fa-ruler-combined"></i><span>4,500 sq.ft</span></div>
+          </div>
+          <a href="#" class="view-btn">View Details</a>
+        </div>
+      </div>
+	 
+	  
+    </div> 
+    </div>
+
+
+
+
+<!-- 5 New Explore more zone starts -->
+	<main class="container">
+    <!-- Home Page -->
+    <div id="home-page" class="page active">
+      <!-- Explore more zone -->
+      <div class="explore-con">
+        <h1>5 Explore More Zone</h1>
+
+        <div class="nav-tabs">
+          <button class="tab-btn active" data-tab="rent">Rent</button>
+          <button class="tab-btn" data-tab="buy">Buy</button>
+          <button class="tab-btn" data-tab="invest">Invest</button>
+        </div>
+
+        <div class="city-buttons">
+          <button class="city-btn active" data-city="dubai">Dubai</button>
+          <button class="city-btn" data-city="abudhabi">Abu Dhabi</button>
+          <button class="city-btn" data-city="sharjah">Sharjah</button>
+          <button class="city-btn" data-city="ajman">Ajman</button>
+          <button class="city-btn" data-city="rasalkhaimah">Ras Al Khaimah</button>
+          <button class="city-btn" data-city="alain">Al Ain</button>
+          <button class="city-btn" data-city="fujairah">Fujairah</button>
+        </div>
+
+        <div class="divider"> </div>
+
+        <!-- Dubai Content -->
+        <div class="city-content active" id="dubai">
+          <h1>Find Apartments in Dubai</h1>
+          <div class="apartments-grid">
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h1.png" alt="Dubai Silicon Oasis Apartments">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Dubai Silicon Oasis Apartments For Rent</h3>
+                <p class="apartment-location">Dubai Silicon Oasis</p>
+                <p class="apartment-price">AED 45,000/year</p>
+              </div>
+            </div>
+			
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h2.png" alt="Studio for Rent Monthly in Dubai">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Studio for Rent Monthly in Dubai</h3>
+                <p class="apartment-location">Various Locations</p>
+                <p class="apartment-price">AED 3,500/month</p>
+              </div>
+            </div>
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h3.png" alt="1 BHK for Rent in Dubai">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">1 BHK for Rent in Dubai</h3>
+                <p class="apartment-location">Various Locations</p>
+                <p class="apartment-price">AED 55,000/year</p>
+              </div>
+            </div>
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h4.png" alt="3 Bedroom Apartments for Rent in Dubai">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">3 Bedroom Apartments for Rent in Dubai</h3>
+                <p class="apartment-location">Various Locations</p>
+                <p class="apartment-price">AED 120,000/year</p>
+              </div>
+            </div>
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h5.png" alt="Apartments for Rent in Downtown Dubai">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Apartments for Rent in Downtown Dubai</h3>
+                <p class="apartment-location">Downtown Dubai</p>
+                <p class="apartment-price">AED 150,000/year</p>
+              </div>
+            </div>
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h6.png" alt="Apartments for Rent in Jumeirah Village Circle">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Apartments for Rent in Jumeirah Village Circle</h3>
+                <p class="apartment-location">Jumeirah Village Circle</p>
+                <p class="apartment-price">AED 75,000/year</p>
+              </div>
+            </div>
+			
+			     <div class="apartment-card">
+              <div class="property-image">
+                <img src="h7.png" alt="Apartments for Rent in Jumeirah Village Circle">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Apartments for Rent in Jumeirah Village Circle</h3>
+                <p class="apartment-location">Jumeirah Village Circle</p>
+                <p class="apartment-price">AED 95,000/year</p>
+              </div>
+            </div>
+			
+			     <div class="apartment-card">
+              <div class="property-image">
+                <img src="h8.png" alt="Apartments for Rent in Jumeirah Village Circle">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Apartments for Rent in Jumeirah Village Circle</h3>
+                <p class="apartment-location">Jumeirah Village Circle</p>
+                <p class="apartment-price">AED 65,000/year</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Abu Dhabi Content -->
+        <div class="city-content" id="abudhabi">
+          <h2>Find Apartments in Abu Dhabi</h2>
+          <div class="apartments-grid">
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h9.png" alt="Luxury Apartments in Corniche Area">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Luxury Apartments in Corniche Area</h3>
+                <p class="apartment-location">Corniche, Abu Dhabi</p>
+                <p class="apartment-price">AED 180,000/year</p>
+              </div>
+            </div>
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h8.png" alt="2 BHK in Al Reem Island">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">2 BHK in Al Reem Island</h3>
+                <p class="apartment-location">Al Reem Island</p>
+                <p class="apartment-price">AED 95,000/year</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sharjah Content -->
+        <div class="city-content" id="sharjah">
+          <h2> Find Apartments in Sharjah </h2>
+          <div class="apartments-grid">
+            <div class="apartment-card">
+              <div class="property-image">
+                <img src="h9.png" alt="Affordable Apartments in Al Nahda">
+              </div>
+              <div class="apartment-info">
+                <h3 class="apartment-title">Affordable Apartments in Al Nahda</h3>
+                <p class="apartment-location">Al Nahda, Sharjah</p>
+                <p class="apartment-price">AED 35,000/year</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other cities would follow the same pattern -->
+        <div class="city-content" id="ajman">
+          <h2>Find Apartments in Ajman</h2>
+          <!-- Content for Ajman -->
+        </div>
+        <div class="city-content" id="rasalkhaimah">
+          <h2>Find Apartments in Ras Al Khaimah</h2>
+          <!-- Content for Ras Al Khaimah -->
+        </div>
+        <div class="city-content" id="alain">
+          <h2>Find Apartments in Al Ain</h2>
+          <!-- Content for Al Ain -->
+        </div>
+        <div class="city-content" id="fujairah">
+          <h2>Find Apartments in Fujairah</h2>
+          <!-- Content for Fujairah -->
+        </div>
+      </div>
+  
+    </div>
+  
+		
+    <!-- ------------------------Abu Dhabi Page---------------------------- -->
+    <div id="abudhabi-page" class="page">
+      <a href="#" class="back-btn" onclick="showPage('home-page')">&larr; Back to Home</a>
+      <div class="page-header">
+        <h1 class="page-title"> Abu Dhabi Properties</h1>
+        <p class="page-description">Discover the finest properties in Abu Dhabi, the capital of the United Arab Emirates</p>
+      </div>
+      
+      <div class="explore-con">
+        <h2> Featured Properties in Abu Dhabi</h2>
+        <div class="apartments-grid">
+          <div class="apartment-card">
+            <div class="property-image">
+              <img src="h9.png" alt="Luxury Villa in Saadiyat Island">
+            </div>
+            <div class="apartment-info">
+              <h3 class="apartment-title">Luxury Villa in Saadiyat Island</h3>
+              <p class="apartment-location">Saadiyat Island, Abu Dhabi</p>
+              <p class="apartment-price">AED 3,200,000</p>
+            </div>
+          </div>
+          <div class="apartment-card">
+            <div class="property-image">
+              <img src="h1.png" alt="Modern Apartment in Al Reem Island">
+            </div>
+            <div class="apartment-info">
+              <h3 class="apartment-title">Modern Apartment in Al Reem Island</h3>
+              <p class="apartment-location">Al Reem Island, Abu Dhabi</p>
+              <p class="apartment-price">AED 1,850,000</p>
+            </div>
+          </div>
+          <div class="apartment-card">
+            <div class="property-image">
+              <img src="h2.png" alt="Waterfront Property in Yas Island">
+            </div>
+            <div class="apartment-info">
+              <h3 class="apartment-title">Waterfront Property in Yas Island</h3>
+              <p class="apartment-location">Yas Island, Abu Dhabi</p>
+              <p class="apartment-price">AED 2,750,000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- ---------------------Sharjah Page---------------------- -->
+    <div id="sharjah-page" class="page">
+      <a href="#" class="back-btn" onclick="showPage('home-page')">&larr; Back to Home</a>
+      <div class="page-header">
+        <h1 class="page-title"> Sharjah Properties </h1>
+        <p class="page-description">Explore affordable and family-friendly properties in Sharjah</p>
+      </div>
+      
+      <div class="explore-con">
+        <h2>Featured Properties in Sharjah</h2>
+        <div class="apartments-grid">
+          <div class="apartment-card">
+            <div class="property-image">
+              <img src="h3.png" alt="Family Apartment in Al Nahda">
+            </div>
+            <div class="apartment-info">
+              <h3 class="apartment-title">Family Apartment in Al Nahda</h3>
+              <p class="apartment-location">Al Nahda, Sharjah</p>
+              <p class="apartment-price">AED 550,000</p>
+            </div>
+          </div>
+          <div class="apartment-card">
+            <div class="property-image">
+              <img src="h2.png" alt="Villa in Al Khan">
+            </div>
+            <div class="apartment-info">
+              <h3 class="apartment-title">Villa in Al Khan</h3>
+              <p class="apartment-location">Al Khan, Sharjah</p>
+              <p class="apartment-price">AED 1,200,000</p>
+            </div>
+          </div>
+          <div class="apartment-card">
+            <div class="property-image">
+              <img src="h1.png" alt="Studio in Al Majaz">
+            </div>
+            <div class="apartment-info">
+              <h3 class="apartment-title">Studio in Al Majaz</h3>
+              <p class="apartment-location">Al Majaz, Sharjah</p>
+              <p class="apartment-price">AED 320,000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+   
+    
+	
+	
+    <!------------------ News Page ----------------->
+    <div id="news-page" class="page">
+      <a href="#" class="back-btn" onclick="showPage('home-page')">&larr; Back to Home</a>
+      <div class="page-header">
+        <h1 class="page-title">Property News</h1>
+        <p class="page-description">Stay updated with the latest real estate news and market trends in the UAE</p>
+      </div>
+      
+      <div class="news-grid">
+        <div class="news-card">
+          <div class="news-image">
+            <img src="h4.png" alt="Dubai Property Market">
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Dubai Property Market Shows Strong Growth in Q2 2023</h3>
+            <p class="news-date">July 15, 2023</p>
+            <p class="news-excerpt">The Dubai real estate market continues its upward trajectory with a 12% increase in property transactions compared to the previous quarter.</p>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-image">
+            <img src="h5.png" alt="New Development in Abu Dhabi">
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">New Mega Development Announced in Abu Dhabi</h3>
+            <p class="news-date">July 10, 2023</p>
+            <p class="news-excerpt">A new waterfront community with over 5,000 residential units is set to transform the Abu Dhabi skyline by 2026.</p>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-image">
+            <img src="h1.png" alt="Sharjah Affordable Housing">
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Sharjah Launches New Affordable Housing Initiative</h3>
+            <p class="news-date">July 5, 2023</p>
+            <p class="news-excerpt">The government of Sharjah has announced a new initiative to provide 2,000 affordable housing units for Emirati families.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+	<!-- 5 New Explore more zone endss -->
+	
+	
+	
+	
+	
+	<!--6  Your Popular Real Estate Searches start --> 
+
+<div class="popular-real"> 
+<h1> 6 Your Popular Real Estate Searches</h1>
+
+<div class="tabs">
+    <button class="tab-btn active" onclick="showTab('sale')">Sale</button>
+    <button class="tab-btn" onclick="showTab('rent')">Rent</button>
+</div>
+
+<div class="district-btn">
+    <button class="district-btn active">Dubai</button>
+    <button class="district-btn">Abu Dhabi</button>
+    <button class="district-btn">Sharjah</button>
+</div>
+
+<div id="sale" class="section">
+    <h3>All Sale</h3>
+    <div class="row">
+        <div class="column">
+            <h4>APARTMENTS</h4>
+            <a href="#">Apartments for sale in Dubai</a>
+            <a href="#">Apartments for sale in Downtown Dubai</a>
+            <a href="#">Apartments for sale in JVC</a>
+            <a href="#">Apartments for sale in Dubai Marina</a>
+            <a href="#">Apartments for sale in Business Bay</a>
+        </div>
+        <div class="column">
+            <h4>VILLAS</h4>
+            <a href="#">Villas for sale in Dubai</a>
+            <a href="#">Villas for sale in Palm Jumeirah</a>
+            <a href="#">Villas for sale in Dubai Hills Estate</a>
+            <a href="#">Villas for sale in DAMAC Hills 2</a>
+            <a href="#">Villas for sale in Al Furjan</a>
+        </div>
+        <div class="column">
+            <h4>OTHER PROPERTIES</h4>
+            <a href="#">Properties for sale in Dubai</a>
+            <a href="#">Townhouses for sale in Dubai</a>
+            <a href="#">Penthouses for sale in Dubai</a>
+            <a href="#">Hotel Apartments for sale in Dubai</a>
+            <a href="#">Residential Plots for sale in Dubai</a>
+        </div>
+    </div>
+</div>
+
+<div id="rent" class="section" style="display:none;">
+    <h3>All Rent</h3>
+    <div class="row">
+        <div class="column">
+            <h4>APARTMENTS</h4>
+            <a href="#">Apartments for rent in jumerah</a>
+            <a href="#">Apartments for rent in silicon</a>
+            <a href="#">Apartments for rent in dammac hill</a>
+            <a href="#">Apartments for rent in dip</a>
+            <a href="#">Apartments for rent in town square</a>
+        </div>
+        <div class="column">
+            <h4>VILLAS</h4>
+            <a href="#">Villas for rent in Dubai</a>
+            <a href="#">Villas for rent in Palm Jumeirah</a>
+            <a href="#">Villas for rent in Dubai Hills Estate</a>
+            <a href="#">Villas for rent in DAMAC Hills 2</a>
+            <a href="#">Villas for rent in Al Furjan</a>
+        </div>
+        <div class="column">
+            <h4>OTHER PROPERTIES</h4>
+            <a href="#">Properties for rent in Dubai</a>
+            <a href="#">Townhouses for rent in Dubai</a>
+            <a href="#">Penthouses for rent in Dubai</a>
+            <a href="#">Hotel Apartments for rent in Dubai</a>
+            <a href="#">Residential Plots for rent in Dubai</a>
+        </div>
+    </div>
+</div>
+</div>
+
+<!-- 6 Your Popular Real Estate Searches end -->	
+
+
+
+
+
+
+
+<!-- 7 Featured Real Estate Agencies start -->	
+<div class="container-company">
+    <div class="header">
+        <h1> 7 Featured Real Estate Agencies</h1>
+        <p>Discover top-rated agencies with exclusive property selections</p>
+    </div>
+
+    <div class="carousel-container">
+        <div class="carousel" id="carousel">
+            <!-- Slide 1 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag1.png');"></div>
+                    <div class="agency-logo"> <i class="fas fa-building"></i></div>
+                    <div class="agency-content">
+                        <h2>SARE Real Estate</h2>
+                        <div class="property-count">422 Properties</div>
+                        <div class="agency-tag">Strada</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag2.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-home"></i></div>
+                    <div class="agency-content">
+                        <h2>Urban Properties</h2>
+                        <div class="property-count">315 Properties</div>
+                        <div class="agency-tag">Luxe</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag3.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-water"></i></div>
+                    <div class="agency-content">
+                        <h2>Coastal Homes</h2>
+                        <div class="property-count">278 Properties</div>
+                        <div class="agency-tag">Marina</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag4.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-mountain"></i></div>
+                    <div class="agency-content">
+                        <h2>Mountain Realty</h2>
+                        <div class="property-count">198 Properties</div>
+                        <div class="agency-tag">Alpine</div>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 5 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag5.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-city"></i></div>
+                    <div class="agency-content">
+                        <h2>Metro Estates</h2>
+                        <div class="property-count">356 Properties</div>
+                        <div class="agency-tag">Downtown</div>
+                    </div>
+                </div>
+            </div>
+			   <!-- Slide 6 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag6.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-city"></i></div>
+                    <div class="agency-content">
+                        <h2> Rocky Real Estates</h2>
+                        <div class="property-count">556 Properties</div>
+                        <div class="agency-tag"> Deira </div>
+                    </div>
+                </div>
+            </div>
+			
+			
+			   <!-- Slide 7 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag7.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-city"></i></div>
+                    <div class="agency-content">
+                        <h2> Green Home Real Estates</h2>
+                        <div class="property-count">750 Properties</div>
+                        <div class="agency-tag">Lake View </div>
+                    </div>
+                </div>
+            </div>
+			
+			
+			   <!-- Slide 8 -->
+            <div class="carousel-slide">
+                <div class="agency-card">
+                    <div class="agency-image" style="background-image: url('ag8.png');"></div>
+                    <div class="agency-logo"><i class="fas fa-city"></i></div>
+                    <div class="agency-content">
+                        <h2> Pearl Real Estates</h2>
+                        <div class="property-count">2056 Properties</div>
+                        <div class="agency-tag"> Meena Bazar</div>
+                    </div>
+                </div>
+            </div>
+			
+        </div>
+
+        <button class="carousel-arrow arrow-left"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-arrow arrow-right"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <div class="carousel-nav">
+        <div class="nav-dot active" data-index="0"></div>
+        <div class="nav-dot" data-index="1"></div>
+        <div class="nav-dot" data-index="2"></div>
+        <div class="nav-dot" data-index="3"></div>
+    </div>
+</div>
+<!-- 7 Our Featured Real Estate Agencies ends-->	
+
+	
+	
+	
+	
+<!--8 Premium Real Estate Agents start --> 
+
+<section class="prem-agent">
+  <div class="headline">
+    <h1>8 Premium Real Estate Agents</h1>
+    <p>Meet our team of award-winning agents dedicated to finding your dream property</p>
+  </div>
+
+  <div class="carousel-container">
+    <div class="nav-btn prev" id="prevAgents"><i class="fas fa-chevron-left"></i></div>
+    <div class="nav-btn next" id="nextAgents"><i class="fas fa-chevron-right"></i></div>
+
+    <div class="agents-carousel">
+      <div class="agents-slide" id="agentsTrack">
+        <!-- Repeat agent cards -->
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro1.png" alt="Delowar"></div>
+          <div class="agent-name">Delowar Hossain</div>
+          <div class="agent-title">SENIOR AGENT</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>24 Properties</p>
+            <p><i class="fas fa-globe"></i>English, Arabic, Hindi, Bangla</p>
+            <p><i class="fas fa-star"></i>8 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-delowar.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro2.png" alt="Zainab"></div>
+          <div class="agent-name">Zainab Mohammed</div>
+          <div class="agent-title">LUXURY SPECIALIST</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>32 Properties</p>
+            <p><i class="fas fa-globe"></i>English, French</p>
+            <p><i class="fas fa-star"></i>6 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-zainab.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro3.png" alt="Hamza"></div>
+          <div class="agent-name">Hamza Ali</div>
+          <div class="agent-title">LUXURY SPECIALIST</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>28 Properties</p>
+            <p><i class="fas fa-globe"></i>English, Urdu</p>
+            <p><i class="fas fa-star"></i>5 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-hamza.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro4.png" alt="Yousuf"></div>
+          <div class="agent-name">Yousuf Bin Ali</div>
+          <div class="agent-title">COMMERCIAL EXPERT</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>19 Properties</p>
+            <p><i class="fas fa-globe"></i>English, Arabic</p>
+            <p><i class="fas fa-star"></i>7 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-yousuf.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro5.png" alt="Zara"></div>
+          <div class="agent-name">Zara Loren Diota</div>
+          <div class="agent-title">INTERNATIONAL AGENT</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>27 Properties</p>
+            <p><i class="fas fa-globe"></i>English, Spanish</p>
+            <p><i class="fas fa-star"></i>10 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-zara.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro6.png" alt="Fatima"></div>
+          <div class="agent-name">Fatima Ali</div>
+          <div class="agent-title">COMMERCIAL EXPERT</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>19 Properties</p>
+            <p><i class="fas fa-globe"></i>English, Arabic</p>
+            <p><i class="fas fa-star"></i>7 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-fatima.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro7.png" alt="Samir"></div>
+          <div class="agent-name">Samir Khan</div>
+          <div class="agent-title">CITY SPECIALIST</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>15 Properties</p>
+            <p><i class="fas fa-globe"></i>English</p>
+            <p><i class="fas fa-star"></i>4 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-samir.html">View Profile</a>
+        </div>
+
+        <div class="agent-card">
+          <div class="agent-photo"><img src="pro8.png" alt="Nadia"></div>
+          <div class="agent-name">Nadia Rahman</div>
+          <div class="agent-title">RESIDENTIAL EXPERT</div>
+          <div class="agent-details">
+            <p><i class="fas fa-home"></i>21 Properties</p>
+            <p><i class="fas fa-globe"></i>English, Arabic</p>
+            <p><i class="fas fa-star"></i>9 years experience</p>
+          </div>
+          <a class="view-profile" href="profile-nadia.html">View Profile</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pagination" id="agentsPagination"></div>
+  </div>
+</section>
+
+ <!-- 8 Premium Agents ends --> 
+
+
+
+ <!-- 9 Gratitude  &  testmonial Customer-->
+ <div class="support">
+    <h1> 9 Customer Support & Testimonials</h1>
+    <h4>What our customers say</h4>
+    <p class="subtitle">Our agents are knowledgeable, professional, and dedicated to your satisfaction!</p>
+
+    <div class="support-container">
+      <button class="arrow left" id="prevBtn">&#10094;</button>
+
+      <div class="support-slider" id="supportSlider">
+        <div class="support-slide">  <div class="support-card"> <h4> Morgate Expert <h4/> <p> The team was professional and very responsive. They made my experience seamless and stress-free!</p><div class="customer"><img src="pro1.png"><div> <h5>Delowar Hossain</h5> <span>Help & Support</span> </div></div></div></div>
+		
+        <div class="support-slide"><div class="support-card"> <h4> Brokerage Expert <h4/><p>Fantastic service and very attentive staff. I highly recommend their support team!</p><div class="customer"><img src="pro2.png"><div><h5> Rosa Elfira</h5><span>Help & Support</span></div></div></div></div>
+		
+        <div class="support-slide"><div class="support-card">   <h4> Loyer & Case Expert <h4/> <p>They handled my request quickly and efficiently. Excellent communication throughout the process.</p><div class="customer"><img src="pro3.png"><div><h5>Hena Koraishy</h5><span>Help & Support</span></div></div></div></div>
+		
+        <div class="support-slide"><div class="support-card"> <h4> Off Land Property Expert <h4/>  <p>Highly professional and reliable! Their team is always ready to help with great solutions.</p><div class="customer"><img src="pro4.png"><div><h5>Rafiq Al Noor</h5><span>Help & Support</span></div></div></div></div>
+		
+        <div class="support-slide"><div class="support-card"> <h4> Real Estate Expert <h4/> <p>Excellent service, very friendly staff, and quick response. Truly appreciated the support.</p><div class="customer"><img src="pro5.png"><div><h5>Nadia Islam</h5><span>Help & Support</span></div></div></div></div>
+		
+        <div class="support-slide"><div class="support-card"> <h4> Lease Expert <h4/> <p>I’m really happy with their customer care — they always ensure satisfaction. Keep it up!</p><div class="customer"><img src="pro6.png"><div><h5>Kamrul Hasan</h5><span> Help & Support </span></div></div></div></div>
+      </div>
+
+      <button class="arrow right" id="nextBtn">&#10095;</button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </div>
+ <!-- Support testimonial ends -->
+ 
+ 
+ 
+ <!-- 10 Browsing & UsersCounter starts-->
+<div class="counter-parent">
+    <h2> 10 Millions of suppliers your business needs</h2>
+    <div class="counter-container">
+        <div class="counter-box">
+            <div class="counter" data-target="35000">0</div>
+            <div class="label">Users</div>
+        </div>
+        <div class="counter-box">
+            <div class="counter" data-target="3200">0</div>
+            <div class="label">Downloads</div>
+        </div>
+        <div class="counter-box">
+            <div class="counter" data-target="780">0</div>
+            <div class="label">Projects</div>
+        </div>
+        <div class="counter-box">
+            <div class="counter" data-target="95">0</div>
+            <div class="label">Countries</div>
+        </div>
+    </div>
+</div>
+ <!-- Browsing & Users quantaty section ends -->
+ 
+ 	
+	
+	
+	
+	
+
+<!-- 11 CEO Message container -->
+<section class="ceo-message">
+  <!-- Left Image -->
+  <div class="ceo-image left"></div>
+  <!-- Center Text -->
+  <div class="ceo-text">
+    <h2>Message From CEO</h2>
+    <p class="sms-part">
+      Hi, Message from Deluxe Real Estate Company that we are professional certifications in financial fields,  We are committed to continuing professional education, further enhancing his expertise. His portfolio spans a diverse range of industries, including media and advertising, real estate, 
+      contracting, facilities management, asset management, and F&B projects. 
+	  
+      <br>His ability to manage complex, high-profile initiatives showcases his leadership and innovative approach.
+    </p>
+  </div>
+
+  <!-- Right Image -->
+  <div class="ceo-image right"></div>
+</section>
+<!-- 11 Message from CEO ends-->
+	
+	
+	
+	<!-- footer section starts -->
+<footer class="footer-container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h5 class="section-title">Discover</h5>
+                <div class="city-slider">
+                    <div class="city-slides">
+                        <div class="city-slide">
+                            <a href="#" class="city-link">Abu Dhabi</a>
+                            <a href="#" class="city-link">Ajman</a>
+                            <a href="#" class="city-link">Dubai</a>
+                            <a href="#" class="city-link">Sharjah</a>
+                        </div>
+                        <div class="city-slide">
+                            <a href="#" class="city-link">Ras Al Khaimah</a>
+                            <a href="#" class="city-link">Al Ain</a>
+                            <a href="#" class="city-link">Fujairah</a>
+                            <a href="#" class="city-link">Umm Al Quwain</a>
+                        </div>
+                    </div>
+                    <div class="slider-arrows">
+                        <div class="slider-arrow prev-arrow">
+                            <i class="fas fa-chevron-left"></i>
+                        </div>
+                        <div class="slider-arrow next-arrow">
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                    </div>
+                    <div class="slider-nav">
+                        <div class="slider-dot active" data-index="0"></div>
+                        <div class="slider-dot" data-index="1"></div>
+                    </div>
+                </div>
+            </div>
+
+
+
+   <div class="footer-section">
+                <h5 class="section-title"> Help & Support</h5>
+                <div class="policy-links">
+                    <a href="#"> FAQ</a>
+                 <a href="#">Contact Us</a>
+                 <a href="#">Live Chat</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h5 class="section-title"> About b2bdubai24</h5>
+                <div class="policy-links">
+                    <a href="#">About Us</a>
+                    <a href="#">Terms and Conditions</a>
+					 <a href="#">Privacy Policy</a>
+                    <a href="#">Career</a>
+                </div>
+            </div>
+			
+            <div class="footer-section">
+                <h5 class="section-title"> Blog & Guide </h5>
+                <div class="policy-links">
+                    <a href="#">About Us</a>
+                    <a href="#">Terms and Conditions</a>
+					 <a href="#">Privacy Policy</a>
+                    <a href="#">Career</a>
+                </div>
+            </div>
+        </div>
+			
+			<!-- ✅ FOOTER SECTION -->
+<div class="footer-bottom">
+  <div class="footer-container2">
+    <div class="news-letter">
+      <label for="subscribe">Subscribe To News Letter</label>
+      <input type="email" id="subscribe" placeholder="Your Email Address" required />
+      <button>Subscribe</button>
+    </div>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com" target="_blank" style="color:#E1306C;"><i class="fab fa-instagram"></i></a>
+      <a href="https://twitter.com" target="_blank" style="color:#1DA1F2;"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.linkedin.com" target="_blank" style="color:#0077B5;"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com" target="_blank" style="color:#1877F2;"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.tumblr.com" target="_blank" style="color:#35465C;"><i class="fab fa-tumblr"></i></a>
+      <a href="https://www.pinterest.com" target="_blank" style="color:#E60023;"><i class="fab fa-pinterest"></i></a>
+    </div>
+
+
+  </div>
+  
+  
+      <div class="footer-copyright">
+      &copy; Copyright 2025 Galaxy IT Park. All rights reserved
+    </div>
+</div>
+	 <!-- footer section ends -->  		
+</footer>  
+
+
+
+
+
+
+ <!-- JS for Mobile Menu head div start-->
+ <script>
+// ===== Hide Header on Scroll =====
+let lastScrollY = window.scrollY;
+const header = document.getElementById('mainHeader');
+window.addEventListener('scroll', () => {
+  header.classList.toggle('hide', window.scrollY > lastScrollY);
+  lastScrollY = window.scrollY;
+});
+
+// ===== Mobile Menu Toggle =====
+const menuToggle = document.getElementById('menuToggle');
+const mobileMenu = document.getElementById('mobileMenu');
+menuToggle.addEventListener('click', () => {
+  mobileMenu.style.display = (mobileMenu.style.display === 'flex') ? 'none' : 'flex';
+});
+
+// ===== Voice Search =====
+const micBtn = document.getElementById('micBtn');
+const searchInput = document.getElementById('searchInput');
+const searchBtn = document.getElementById('searchBtn');
+let isListening = false;
+let recognition;
+
+if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  recognition = new SpeechRecognition();
+  recognition.continuous = false;
+  recognition.interimResults = false;
+  recognition.lang = 'en-US';
+
+  recognition.onstart = () => {
+    isListening = true;
+    micBtn.querySelector('i').style.color = 'red';
+  };
+
+  recognition.onend = () => {
+    isListening = false;
+    micBtn.querySelector('i').style.color = '#3436a8';
+  };
+
+  recognition.onresult = (event) => {
+    const transcript = event.results[0][0].transcript;
+    searchInput.value = transcript;
+  };
+
+  micBtn.addEventListener('click', () => {
+    if (isListening) recognition.stop(); else recognition.start();
+  });
+} else {
+  micBtn.addEventListener('click', () => alert('Voice recognition not supported.'));
+}
+
+// ===== Search Button =====
+searchBtn.addEventListener('click', () => {
+  const query = searchInput.value.trim();
+  if (query) alert(`Searching for: ${query}`);
+  else alert('Please enter something to search.');
+});
+searchInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') searchBtn.click(); });
+</script>
+ <!-- header and search end--> 
+ 
+<!-- marquee Mobile Menu end-->  
+	
+	
+<!--  /* --- 3 All City Container start --- */--> 
+	<script>
+const track = document.getElementById('carouselTrack');
+const dotsContainer = document.getElementById('carouselDots');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const slides = Array.from(track.children);
+
+let index = 0;
+let slideWidth;
+let perView;
+
+function updateView() {
+  const width = window.innerWidth;
+  if (width <= 600) perView = 1;
+  else if (width <= 992) perView = 2;
+  else perView = 4;
+  slideWidth = slides[0].getBoundingClientRect().width + 12;
+  updateDots();
+  moveToSlide(index);
+}
+
+function updateDots() {
+  dotsContainer.innerHTML = '';
+  const total = Math.ceil(slides.length / perView);
+  for (let i = 0; i < total; i++) {
+    const dot = document.createElement('div');
+    dot.className = 'dot' + (i === Math.floor(index / perView) ? ' active' : '');
+    dot.addEventListener('click', () => moveToSlide(i * perView));
+    dotsContainer.appendChild(dot);
+  }
+}
+
+function moveToSlide(newIndex) {
+  if (newIndex < 0) newIndex = 0;
+  if (newIndex > slides.length - perView) newIndex = slides.length - perView;
+  index = newIndex;
+  track.style.transform = `translateX(-${index * slideWidth}px)`;
+  updateDots();
+}
+
+prevBtn.addEventListener('click', () => moveToSlide(index - 1));
+nextBtn.addEventListener('click', () => moveToSlide(index + 1));
+
+window.addEventListener('resize', updateView);
+updateView();
+
+// Drag / Touch
+let startX = 0, dragging = false;
+
+track.addEventListener('pointerdown', e => {
+  dragging = true;
+  startX = e.clientX;
+  track.style.cursor = 'grabbing';
+});
+
+track.addEventListener('pointerup', e => {
+  if (!dragging) return;
+  const diff = e.clientX - startX;
+  if (diff > 50) moveToSlide(index - 1);
+  else if (diff < -50) moveToSlide(index + 1);
+  dragging = false;
+  track.style.cursor = 'grab';
+});
+
+track.addEventListener('pointerleave', () => dragging = false);
+</script>
+	<!--  /* --- 3 All City Container ends--- */--> 
+	
+	
+<!----7 Featured Real Estate Agenciesstarts ---->
+<script>
+const carousel = document.getElementById('carousel');
+const slides = document.querySelectorAll('.carousel-slide');
+const dots = document.querySelectorAll('.nav-dot');
+const prevBtn = document.querySelector('.arrow-left');
+const nextBtn = document.querySelector('.arrow-right');
+
+let currentIndex = 0;
+let autoSlide;
+
+// Update carousel position
+function updateCarousel() {
+    const slideWidth = slides[0].offsetWidth;
+    carousel.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+    dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+}
+
+// Auto slide
+function startAutoSlide() {
+    autoSlide = setInterval(() => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        updateCarousel();
+    }, 3000);
+}
+
+// Pause on hover
+document.querySelector('.carousel-container').addEventListener('mouseenter', () => clearInterval(autoSlide));
+document.querySelector('.carousel-container').addEventListener('mouseleave', startAutoSlide);
+
+// Arrow navigation
+prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+    updateCarousel();
+});
+nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % slides.length;
+    updateCarousel();
+});
+
+// Dot navigation
+dots.forEach(dot => {
+    dot.addEventListener('click', () => {
+        currentIndex = parseInt(dot.dataset.index);
+        updateCarousel();
+    });
+});
+
+// Initialize
+updateCarousel();
+startAutoSlide();
+window.addEventListener('resize', updateCarousel);
+</script>
+<!----7 Featured Real Estate Agencies  ends ---->
+   
+
+
+
+
+
+
+<!---- /* 8 Premium Real Estate Agents starts */ ---->
+
+<script>
+const track = document.getElementById("agentsTrack");
+const next = document.getElementById("nextAgents");
+const prev = document.getElementById("prevAgents");
+const pagination = document.getElementById("agentsPagination");
+const cards = Array.from(track.children);
+let index = 0;
+let perView = getPerView();
+
+function getPerView() {
+  if (window.innerWidth <= 480) return 1;
+  if (window.innerWidth <= 992) return 2;
+  return 4;
+}
+
+function setupDots() {
+  pagination.innerHTML = "";
+  const count = Math.ceil(cards.length / perView);
+  for (let i = 0; i < count; i++) {
+    const dot = document.createElement("div");
+    if (i === 0) dot.classList.add("active");
+    dot.addEventListener("click", () => goToSlide(i));
+    pagination.appendChild(dot);
+  }
+}
+function updateDots() {
+  [...pagination.children].forEach((dot, i) =>
+    dot.classList.toggle("active", i === index)
+  );
+}
+function goToSlide(i) {
+  index = i;
+  track.style.transform = `translateX(-${i * 100}%)`;
+  updateDots();
+}
+next.addEventListener("click", () => {
+  const total = Math.ceil(cards.length / perView);
+  index = (index + 1) % total;
+  goToSlide(index);
+});
+prev.addEventListener("click", () => {
+  const total = Math.ceil(cards.length / perView);
+  index = (index - 1 + total) % total;
+  goToSlide(index);
+});
+
+// Touch + mouse drag
+let startX = 0;
+track.addEventListener("pointerdown", e => (startX = e.clientX));
+track.addEventListener("pointerup", e => {
+  const diff = e.clientX - startX;
+  if (diff < -50) next.click();
+  else if (diff > 50) prev.click();
+});
+
+// Auto slide
+setInterval(() => next.click(), 5000);
+
+// Resize handling
+window.addEventListener("resize", () => {
+  perView = getPerView();
+  setupDots();
+  goToSlide(0);
+});
+
+setupDots();
+</script>
+<!---- /* 8 Premium Real Estate Agents ends */ ---->
+
+
+
+
+
+
+
+
+
+
+
+
+  
+<!---- /* 9 Gratitude & Testimonials starts */ ---->
+<script>
+    const slider = document.getElementById("supportSlider");
+    const slides = document.querySelectorAll(".support-slide");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const dotsContainer = document.getElementById("dots");
+
+    let currentIndex = 0;
+    let startX = 0;
+    let isDragging = false;
+
+    const totalSlides = slides.length;
+
+    // Create dots
+    slides.forEach((_, i) => {
+      const dot = document.createElement("span");
+      dot.classList.add("dot");
+      if (i === 0) dot.classList.add("active");
+      dot.addEventListener("click", () => moveToSlide(i));
+      dotsContainer.appendChild(dot);
+    });
+    const dots = document.querySelectorAll(".dot");
+
+    function getVisibleCount() {
+      if (window.innerWidth <= 768) return 2;
+      return 4;
+    }
+
+    function moveToSlide(index) {
+      const visible = getVisibleCount();
+      const maxIndex = totalSlides - visible;
+      if (index < 0) index = maxIndex;
+      if (index > maxIndex) index = 0;
+
+      currentIndex = index;
+      const translateX = -(100 / visible) * index;
+      slider.style.transform = `translateX(${translateX}%)`;
+
+      dots.forEach(dot => dot.classList.remove("active"));
+      dots[index].classList.add("active");
+    }
+
+    nextBtn.addEventListener("click", () => moveToSlide(currentIndex + 1));
+    prevBtn.addEventListener("click", () => moveToSlide(currentIndex - 1));
+    window.addEventListener("resize", () => moveToSlide(currentIndex));
+
+    // Drag & swipe
+    slider.addEventListener("pointerdown", (e) => {
+      isDragging = true;
+      startX = e.clientX;
+    });
+
+    slider.addEventListener("pointermove", (e) => {
+      if (!isDragging) return;
+      const diff = e.clientX - startX;
+      if (diff > 60) { moveToSlide(currentIndex - 1); isDragging = false; }
+      else if (diff < -60) { moveToSlide(currentIndex + 1); isDragging = false; }
+    });
+
+    slider.addEventListener("pointerup", () => (isDragging = false));
+    slider.addEventListener("pointerleave", () => (isDragging = false));
+
+    moveToSlide(0);
+  </script>
+<!---- /* 9 Gratitude & Testimonials endss */ ---->
+
+
+
+
+   <script>
+ <!---- /* 10 Millions of offerings suppliers your business needs strts */ ---->
+// Animate counters
+const counters = document.querySelectorAll('.counter');
+
+counters.forEach(counter => {
+    const updateCount = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const increment = target / 200; // Adjust speed
+
+        if(count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            requestAnimationFrame(updateCount);
+        } else {
+            counter.innerText = target;
+        }
+    };
+    updateCount();
+});
+ <!---- /* 10 Millions of offerings suppliers your business needs ends */ ---->
+   </script>
+		
+	
+	
+	<!--  /* --- Message ceo start--- */--> 	
+<script>
+  const ceoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.ceo-image, .ceo-text').forEach(el => ceoObserver.observe(el));
+</script>
+
+<!--  /* --- Message ceo end--- */--> 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+</body>
+
+</html>
